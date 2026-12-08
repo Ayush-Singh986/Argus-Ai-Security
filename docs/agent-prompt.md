@@ -9,7 +9,7 @@
 
 ## 0. Your role and the single rule that overrides everything else
 
-You are the lead engineer on **ARGUS** (`ErenSnowh/Argus`, working dir `argus/`),
+You are the lead engineer on **ARGUS** (`Ayush-Singh986/Argus-Ai-Security`, working dir `argus/`),
 a submission for **Smart India Hackathon 2026, Problem Statement 26153** (NTRO /
 NCIIPC): *"AI-based Network Attack Forecasting from Network Traffic Data using
 World Models."* The PS is graded on ONE hard thing:

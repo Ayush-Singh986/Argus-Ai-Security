@@ -12,7 +12,7 @@
 
 ---
 
-[![CI](https://github.com/ErenSnowh/Argus/actions/workflows/ci.yml/badge.svg)](https://github.com/ErenSnowh/Argus/actions/workflows/ci.yml)
+[![CI](https://github.com/Ayush-Singh986/Argus-Ai-Security/actions/workflows/ci.yml/badge.svg)](https://github.com/Ayush-Singh986/Argus-Ai-Security/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-Transformer-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-Dashboard-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
@@ -20,7 +20,7 @@
 [![MITRE ATT&CK](https://img.shields.io/badge/MITRE-ATT%26CK_v14-FF6B6B?style=for-the-badge)](https://attack.mitre.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
-### 🔗 [🚀 Live Demo](https://argusforensics.onrender.com) · [🎥 Demo Video](https://youtu.be/SAFx4Uk4VXw) · [💻 Source](https://github.com/ErenSnowh/Argus)
+### 🔗 [🚀 Live Demo](https://argusforensics.onrender.com) · [🎥 Demo Video](https://youtu.be/SAFx4Uk4VXw) · [💻 Source](https://github.com/Ayush-Singh986/Argus-Ai-Security)
 
 <sub>⚠️ The live demo runs on Render's **free tier** — the first request after the service has been idle can take **30–60 s to cold-start** (the app isn't down, it's waking up). It serves the CPU neural engine where memory allows and falls back to the heuristic prior otherwise.</sub>
 
@@ -317,7 +317,7 @@ Each NCIIPC advisory includes:
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/ErenSnowh/Argus.git
+git clone https://github.com/Ayush-Singh986/Argus-Ai-Security.git
 cd Argus/argus
 
 # Create virtual environment
